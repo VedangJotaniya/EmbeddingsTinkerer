@@ -109,3 +109,4 @@ Below is an example of what the visualization can look like when you plot embedd
 ## Notes
 
 This project is designed as a data science visualization tool for understanding embedding behavior and exploring vector-space relationships in a production-ready Flask structure."# EmbeddingsTinkerer" 
+"# EmbeddingsTinkerer" 
