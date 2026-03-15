@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: gunicorn --bind 0.0.0.0:5000 backend.wsgi:app
+    volumes:
+      - .:/app
+    ports:
+      - "5000:5000"
+    environment:
+      FLASK_DEBUG: 1
+      SECRET_KEY: "your_super_secret_key_here"
+    # Add a restart policy to ensure the service restarts if it fails
+    restart: unless-stopped

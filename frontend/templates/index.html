@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Vector Visualization</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="input-section">
+            <h1>Vector Input</h1>
+            <div id="vector-inputs">
+                <div class="vector-input-row">
+                    <input type="text" class="vector-input" placeholder="e.g., 'Hello world', 'Another sentence'">
+                    <button class="remove-row-btn">Remove</button>
+                </div>
+            </div>
+            <button id="add-row-btn">Add Vector Row</button>
+            
+            <h2>Equation Input (Optional)</h2>
+            <input type="text" id="equation-input" placeholder="e.g., x^2 + y^2 = 1">
+            
+            <button id="visualize-btn">Visualize Vectors</button>
+            <div id="message-area" class="message-area"></div>
+        </div>
+        
+        <div class="visualization-section">
+            <h1>Visualization</h1>
+            <div id="plot-area"></div>
+        </div>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
